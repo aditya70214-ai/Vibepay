@@ -1,0 +1,6 @@
+{
+  "app_logo": "assets/images/logo.png",
+  "success_icon": "assets/icons/check.png",
+  "error_icon": "assets/icons/cross.png",
+  "wallet_icon": "assets/icons/wallet.png"
+}
