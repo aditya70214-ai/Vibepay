@@ -1,0 +1,29 @@
+name: vibepay
+description: Modern Fintech and Escrow Payment Application.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0 # Backend API connect karne ke liye
+  shared_preferences: ^2.2.1 # User login data save karne ke liye
+  google_fonts: ^6.1.0 # Neon/Modern fonts ke liye
+  flutter_svg: ^2.0.7 # Icons ke liye
+  intl: ^0.18.1 # Currency format ke liye
+  provider: ^6.0.5 # State management ke liye
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  # Assets folder agar images use karni hain toh
+  # assets:
+  #   - assets/images/
+  
