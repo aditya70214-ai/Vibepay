@@ -1,0 +1,17 @@
+VIBEPAY - PRIVACY POLICY (Draft)
+--------------------------------
+1. Data Collection: Hum user ka Naam, Phone aur KYC docs lete hain.
+2. Security: Paisa Escrow mein 100% surakshit rehta hai.
+3. Transaction: Har len-den encrypted hai.
+4. Escrow Rules: Agar kaam poora nahi hota, toh paisa buyer ko wapas milega.
+5. Compliance: Hum RBI aur Indian IT Acts ka palan karte hain.
+
+VIBEPAY - PRIVACY & TERMS OF SERVICE
+-------------------------------------
+Last Updated: January 2026
+
+1. DATA ENCRYPTION: VibePay ensures all financial data is encrypted.
+2. ESCROW GUARANTEE: Money is held by VibePay until deal completion.
+3. KYC COMPLIANCE: Identity verification is mandatory for all users.
+4. USER RIGHTS: Users can request data deletion at any time.
+5. DISPUTE RESOLUTION: Admin holds the final right to release funds in case of conflict.

@@ -1,0 +1,7 @@
+REQUIRED ASSETS LIST:
+---------------------
+1. logo.png (App ka main logo)
+2. splash_bg.jpg (Background image for splash screen)
+3. default_user.png (Profile placeholder)
+4. success_check.gif (Payment success animation)
+5. security_shield.svg (Escrow security icon)
