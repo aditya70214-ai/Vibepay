@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VibePay | Admin Control Room</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: white; margin: 0; }
+        .sidebar { width: 250px; height: 100vh; background: #1e293b; position: fixed; padding: 20px; }
+        .main-content { margin-left: 280px; padding: 40px; }
+        .card { background: #334155; padding: 20px; border-radius: 15px; margin-bottom: 20px; display: inline-block; width: 200px; text-align: center; }
+        .btn { padding: 10px 20px; background: #38bdf8; border: none; border-radius: 5px; cursor: pointer; color: black; font-weight: bold; }
+        .status-up { color: #4ade80; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>VibePay Admin</h2>
+        <hr>
+        <p>📊 Dashboard</p>
+        <p>👤 User Management</p>
+        <p>🛡️ KYC Queue</p>
+        <p>💰 Escrow Control</p>
+        <p>⚙️ System Settings</p>
+    </div>
+
+    <div class="main-content">
+        <h1>System Overview</h1>
+        
+        <div class="card">
+            <h3>Total Users</h3>
+            <h2 class="status-up">1,250</h2>
+        </div>
+        
+        <div class="card">
+            <h3>Live Escrow</h3>
+            <h2 style="color: #fbbf24;">₹ 8,45,000</h2>
+        </div>
+
+        <div class="card">
+            <h3>Daily Txn</h3>
+            <h2>450</h2>
+        </div>
+
+        <br><br>
+        <h2>Recent KYC Requests</h2>
+
+        <table border="1" width="100%" style="border-collapse: collapse; text-align: left;">
+            <tr style="background: #1e293b;">
+                <th>User ID</th>
+                <th>Name</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td>#UID9876</td>
+                <td>Rahul Sharma</td>
+                <td><span style="color: #fbbf24;">Pending</span></td>
+                <td><button class="btn">Verify Now</button></td>
+            </tr>
+        </table>
+
+    
+    <br><br>
+<h2>Pending Bank Withdrawals</h2>
+<table border="1" width="100%" style="border-collapse: collapse; text-align: left; background: #1e293b;">
+    <tr>
+        <th>User ID</th>
+        <th>Amount</th>
+        <th>Bank Name</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td>#UID1122</td>
+        <td>₹ 15,000</td>
+        <td>State Bank of India</td>
+        <td>
+            <button class="btn" onclick="processWithdrawal('W101', 'APPROVE')" style="background: #4ade80;">Approve</button>
+            <button class="btn" onclick="processWithdrawal('W101', 'REJECT')" style="background: #ef4444;">Reject</button>
+        </td>
+    </tr>
+</table>
+
+<script src="kyc_approval_queue.js"></script>
+<script src="withdrawal_manager.js"></script>
+
+</div>
+</body>
+</html>
