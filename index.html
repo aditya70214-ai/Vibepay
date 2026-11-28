@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibePay - Project Dashboard & Navigation Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #0a0e17; color: #f3f4f6; font-family: system-ui, -apple-system, sans-serif; padding-bottom: 40px; }
+    .hero { background: linear-gradient(135deg, rgba(121,40,202,0.2) 0%, rgba(0,242,254,0.2) 100%); border-bottom: 1px solid #1f2937; padding: 40px 0; margin-bottom: 30px; }
+    .badge-custom { background: linear-gradient(45deg, #7928ca, #00f2fe); color: white; font-weight: 600; }
+    .card-custom { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; transition: transform 0.2s, box-shadow 0.2s; height: 100%; }
+    .card-custom:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,242,254,0.15); border-color: #00f2fe; }
+    .section-title { color: #00f2fe; border-left: 4px solid #00f2fe; padding-left: 12px; margin-bottom: 20px; font-weight: 700; }
+    .file-link { display: flex; align-items: center; padding: 10px 14px; margin-bottom: 8px; background-color: #1f2937; border-radius: 8px; color: #f3f4f6; text-decoration: none; transition: all 0.2s; }
+    .file-link:hover { background-color: #374151; color: #00f2fe; padding-left: 18px; }
+    .file-link i { margin-right: 10px; font-size: 1.1rem; }
+    .live-demo-card { border: 2px solid #00f2fe; background: linear-gradient(180deg, #111827 0%, #1e1b4b 100%); }
+    .btn-live { background: linear-gradient(45deg, #00f2fe, #4facfe); color: #000; font-weight: 700; border: none; }
+  </style>
+</head>
+<body>
+  <header class="hero text-center">
+    <div class="container">
+      <span class="badge badge-custom px-3 py-2 rounded-pill mb-3">🚀 VibePay Hub</span>
+      <h1 class="display-4 fw-bold">VibePay Project Dashboard</h1>
+      <p class="lead text-muted mx-auto" style="max-width: 600px;">Centralized navigation hub for live web portals, source code modules, database scripts, and documentation.</p>
+    </div>
+  </header>
+  <div class="container">
+    <div class="mb-5">
+      <h3 class="section-title"><i class="fa-solid fa-desktop me-2"></i>Live Web Dashboards & Portals</h3>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom live-demo-card p-3 text-center">
+            <div class="mb-3 text-warning"><i class="fa-solid fa-user-shield fa-3x"></i></div>
+            <h5 class="fw-bold">Super Admin</h5>
+            <p class="text-muted small">System metrics, global controls, and node management.</p>
+            <a href="super_admin_dashboard.html" class="btn btn-live btn-sm w-100">Launch Portal</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom live-demo-card p-3 text-center">
+            <div class="mb-3 text-danger"><i class="fa-solid fa-scale-balanced fa-3x"></i></div>
+            <h5 class="fw-bold">Dispute Hub</h5>
+            <p class="text-muted small">Escrow dispute resolution and seller/buyer mediation.</p>
+            <a href="dispute_management.html" class="btn btn-live btn-sm w-100">Launch Portal</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom live-demo-card p-3 text-center">
+            <div class="mb-3 text-info"><i class="fa-solid fa-list-check fa-3x"></i></div>
+            <h5 class="fw-bold">Audit Logs</h5>
+            <p class="text-muted small">Security log viewer, event auditing, and API trails.</p>
+            <a href="audit_logs_viewer.html" class="btn btn-live btn-sm w-100">Launch Portal</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom live-demo-card p-3 text-center">
+            <div class="mb-3 text-success"><i class="fa-solid fa-chart-line fa-3x"></i></div>
+            <h5 class="fw-bold">Payment Monitor</h5>
+            <p class="text-muted small">Real-time transaction tracking & escrow flow state.</p>
+            <a href="payment_monitor.html" class="btn btn-live btn-sm w-100">Launch Portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mb-5">
+      <h3 class="section-title"><i class="fa-brands fa-node-js me-2"></i>Backend Services & Controllers (JS)</h3>
+      <div class="row g-3">
+        <div class="col-md-4 col-lg-3"><a href="app.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>app.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="user_auth.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>user_auth.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="user_routes.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>user_routes.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="user_model.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>user_model.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="wallet_engine.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>wallet_engine.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="transaction_handler.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>transaction_handler.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="escrow_logic.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>escrow_logic.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="escrow_dispute.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>escrow_dispute.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="payment_gateway_api.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>payment_gateway_api.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="payout_service.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>payout_service.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="bank_transfer_service.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>bank_transfer_service.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="withdrawal_manager.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>withdrawal_manager.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="kyc_approval_queue.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>kyc_approval_queue.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="notification_service.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>notification_service.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="chat_history_service.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>chat_history_service.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="activity_logs.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>activity_logs.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="admin_routes.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>admin_routes.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="admin_settings.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>admin_settings.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="admin_staff_controller.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>admin_staff_controller.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="staff_management.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>staff_management.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="staff_performance.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>staff_performance.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="internal_staff_collab.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>internal_staff_collab.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="support_ticket_system.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>support_ticket_system.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="system_analytics.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>system_analytics.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="referral_logic.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>referral_logic.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="role_validator.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>role_validator.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="encryption_middleware.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>encryption_middleware.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="middleware_security.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>middleware_security.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="image_upload_handler.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>image_upload_handler.js</a></div>
+        <div class="col-md-4 col-lg-3"><a href="database_config.js" class="file-link"><i class="fa-brands fa-js text-warning"></i>database_config.js</a></div>
+      </div>
+    </div>
+    <div class="mb-5">
+      <h3 class="section-title"><i class="fa-solid fa-mobile-screen-button me-2"></i>Mobile App Modules (Flutter / Dart)</h3>
+      <div class="row g-3">
+        <div class="col-md-4 col-lg-3"><a href="main.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>main.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="splash.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>splash.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="login_signup.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>login_signup.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="home_feed.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>home_feed.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="wallet_dashboard.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>wallet_dashboard.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="add_money.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>add_money.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="send_money.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>send_money.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="escrow_creation.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>escrow_creation.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="transaction_history.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>transaction_history.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="bank_account_link.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>bank_account_link.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="withdrawal_request.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>withdrawal_request.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="qr_scanner.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>qr_scanner.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="kyc_upload.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>kyc_upload.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="kyc_status_page.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>kyc_status_page.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="my_profile.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>my_profile.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="edit_profile.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>edit_profile.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="security_center.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>security_center.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="security_pin.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>security_pin.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="notifications_page.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>notifications_page.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="notification_manager.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>notification_manager.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="chat_list.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>chat_list.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="chat_window.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>chat_window.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="voice_video_call.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>voice_video_call.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="broadcast_channel.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>broadcast_channel.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="stories_view.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>stories_view.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="refer_and_earn.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>refer_and_earn.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="search_discovery.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>search_discovery.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="help_center.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>help_center.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="user_guide.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>user_guide.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="legal_policies.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>legal_policies.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="terms_and_conditions.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>terms_and_conditions.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="admin_help_chat.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>admin_help_chat.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="api_service.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>api_service.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="theme_config.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>theme_config.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="app_settings.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>app_settings.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="alert_popups.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>alert_popups.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="custom_buttons.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>custom_buttons.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="custom_widgets.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>custom_widgets.dart</a></div>
+        <div class="col-md-4 col-lg-3"><a href="error_boundary.dart" class="file-link"><i class="fa-solid fa-code text-info"></i>error_boundary.dart</a></div>
+      </div>
+    </div>
+    <div class="row g-4 mb-5">
+      <div class="col-md-6">
+        <h3 class="section-title"><i class="fa-solid fa-database me-2"></i>Database Scripts (SQL)</h3>
+        <div class="row g-3">
+          <div class="col-12"><a href="database_backup_script.sql" class="file-link"><i class="fa-solid fa-database text-primary"></i>database_backup_script.sql</a></div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <h3 class="section-title"><i class="fa-solid fa-sliders me-2"></i>Configurations & Manifests</h3>
+        <div class="row g-3">
+          <div class="col-md-6"><a href="pubspec.yaml" class="file-link"><i class="fa-solid fa-file-code text-success"></i>pubspec.yaml</a></div>
+          <div class="col-md-6"><a href="icon_assets_config.json" class="file-link"><i class="fa-solid fa-file-code text-success"></i>icon_assets_config.json</a></div>
+          <div class="col-md-6"><a href="assets_list.txt" class="file-link"><i class="fa-solid fa-file-lines text-secondary"></i>assets_list.txt</a></div>
+          <div class="col-md-6"><a href=".gitignore" class="file-link"><i class="fa-solid fa-file-circle-minus text-secondary"></i>.gitignore</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="mb-5">
+      <h3 class="section-title"><i class="fa-solid fa-book me-2"></i>Documentation & Policies</h3>
+      <div class="row g-3">
+        <div class="col-md-4"><a href="README.md" class="file-link"><i class="fa-solid fa-file-lines text-primary"></i>README.md</a></div>
+        <div class="col-md-4"><a href="readme_documentation.md" class="file-link"><i class="fa-solid fa-file-lines text-primary"></i>readme_documentation.md</a></div>
+        <div class="col-md-4"><a href="privacy_policy.md" class="file-link"><i class="fa-solid fa-file-shield text-danger"></i>privacy_policy.md</a></div>
+        <div class="col-md-4"><a href="privacy_policy.txt" class="file-link"><i class="fa-solid fa-file-lines text-secondary"></i>privacy_policy.txt</a></div>
+        <div class="col-md-4"><a href="refund_policy.txt" class="file-link"><i class="fa-solid fa-file-lines text-secondary"></i>refund_policy.txt</a></div>
+        <div class="col-md-4"><a href="terms_conditions.md" class="file-link"><i class="fa-solid fa-file-contract text-warning"></i>terms_conditions.md</a></div>
+      </div>
+    </div>
+  </div>
+  <footer class="text-center text-muted py-4 border-top border-secondary">
+    <div class="container">
+      <p class="mb-0">VibePay Fintech Ecosystem &copy; 2026.</p>
+    </div>
+  </footer>
+</body>
+</html>
