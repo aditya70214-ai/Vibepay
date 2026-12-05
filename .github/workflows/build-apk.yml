@@ -20,10 +20,24 @@ jobs:
       - name: Generate Android platform
         run: flutter create --platforms=android .
 
-      - name: Prepare Flutter source files
+      - name: Copy and clean Dart files
         run: |
           mkdir -p lib
           cp -f ./*.dart lib/
+
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          for file in Path("lib").glob("*.dart"):
+              code = file.read_text(encoding="utf-8")
+              code = re.sub(
+                  r'\[span_\d+\]\((?:start_span|end_span)\)',
+                  '',
+                  code
+              )
+              file.write_text(code, encoding="utf-8")
+          PY
 
       - name: Install dependencies
         run: flutter pub get
