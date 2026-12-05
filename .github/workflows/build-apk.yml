@@ -17,13 +17,13 @@ jobs:
         with:
           channel: stable
 
-      - name: Check project
-        run: |
-          ls -la
-          flutter --version
-
       - name: Generate Android platform
         run: flutter create --platforms=android .
+
+      - name: Prepare Flutter source files
+        run: |
+          mkdir -p lib
+          cp -f ./*.dart lib/
 
       - name: Install dependencies
         run: flutter pub get
