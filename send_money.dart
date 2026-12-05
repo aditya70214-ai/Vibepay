@@ -105,7 +105,7 @@ class SendMoneyScreen extends StatelessWidget {
             SizedBox(height: 20),
             Text("Safaltapoorvak Bheja Gaya!", style: TextStyle(color: Colors.white, fontSize: 18)),
             SizedBox(height: 10),
-            Text("Aapka len-den poora ho gaya hai.", style: TextStyle(color: Colors.grey), textAlign: TextAlign.center,)
+            Text("Aapka len-den poora ho gaya hai.", style: TextStyle(color: Colors.grey), textAlign: TextAlign.center,),
              SizedBox(height: 20),
             TextButton(onPressed: () => Navigator.pop(context), child: Text("Theek Hai", style: TextStyle(color: Color(0xFF38BDF8))))
           ],
